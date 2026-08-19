@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>À propos — Ariel Sanfo</title>
+<link rel="stylesheet" href="style.css">
+<style>@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap');</style>
+</head>
+<body>
+
+<nav class="nav" id="nav">
+  <a href="index.html" class="nav-brand">
+    <svg width="34" height="34" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <rect width="40" height="40" rx="11" fill="url(#logoGrad)"/>
+      <path d="M13 27L18.2 13H21.8L27 27H23.6L22.5 23.8H17.4L16.3 27H13ZM18.3 21.1H21.6L20.3 17.1H19.7L18.3 21.1Z" fill="white"/>
+      <defs>
+        <linearGradient id="logoGrad" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#8677F2"/>
+          <stop offset="1" stop-color="#5A47D6"/>
+        </linearGradient>
+      </defs>
+    </svg>
+    <span class="nav-logo">Ariel<span>.</span>Sanfo</span>
+  </a>
+  <div class="nav-links" id="navLinks">
+    <a href="about.html" class="active">À propos</a>
+    <a href="index.html#work">Projets</a>
+    <a href="skills.html">Compétences</a>
+    <a href="contact.html">Contact</a>
+  </div>
+  <a href="contact.html" class="nav-cta">Me contacter</a>
+  <button class="nav-burger" id="navBurger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="about.html">À propos</a>
+  <a href="index.html#work">Projets</a>
+  <a href="skills.html">Compétences</a>
+  <a href="contact.html">Contact</a>
+</div>
+
+<section class="section" id="about">
+  <div class="about-grid">
+    <div class="about-text">
+      <div class="reveal">
+        <div class="section-tag">À propos</div>
+        <h2 class="section-title">Un développeur qui aime<br>transformer une idée floue<br>en produit utilisable.</h2>
+      </div>
+      <p class="reveal stagger-1">Je suis <strong>Ariel Sanfo</strong>, développeur full-stack basé à Yaoundé, actuellement en <strong>Master 1 Génie Logiciel</strong> à l'ISESTMA. Je me spécialise dans le développement <strong>mobile avec Flutter</strong> et les architectures web combinant <strong>React</strong> et <strong>Spring Boot</strong>.</p>
+      <p class="reveal stagger-2">Ce qui m'anime, c'est de prendre un besoin métier concret — une gestion de stock, une plateforme de mise en relation, un suivi de présence — et de le transformer en une interface claire, rapide, et agréable à utiliser.</p>
+      <p class="reveal stagger-3">Encore tôt dans ma carrière, mais déjà habitué à porter un projet du cahier des charges jusqu'au déploiement, seul ou en petite équipe.</p>
+    </div>
+    <div class="facts-card reveal stagger-2">
+      <div class="fact-row"><span class="fact-label">Localisation</span><span class="fact-value">Yaoundé, Cameroun</span></div>
+      <div class="fact-row"><span class="fact-label">Formation actuelle</span><span class="fact-value">Master 1 Génie Logiciel</span></div>
+      <div class="fact-row"><span class="fact-label">Langues</span><span class="fact-value">Français, Anglais</span></div>
+      <div class="fact-row"><span class="fact-label">Mode de travail</span><span class="fact-value">Télétravail uniquement</span></div>
+      <div class="fact-row"><span class="fact-label">Disponibilité</span><span class="fact-value avail">Ouvert aux missions</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== IDENTITE : VISION / SLOGAN / VALEURS ===== -->
+<section class="section identity-section" id="identity">
+  <div class="reveal" style="text-align:center;">
+    <div class="section-tag" style="justify-content:center;">Mon approche</div>
+    <h2 class="section-title" style="margin-left:auto;margin-right:auto;">Ce qui guide mon travail d'ingénieur.</h2>
+  </div>
+
+  <div class="identity-grid">
+    <div class="identity-card reveal stagger-1">
+      <div class="identity-icon">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg>
+      </div>
+      <div class="identity-label">Vision</div>
+      <p class="identity-text">Je crois que la meilleure technologie est celle qui disparaît derrière l'usage — simple pour celui qui la manipule, rigoureuse pour celui qui la construit. Mon objectif : concevoir des outils numériques accessibles aux réalités locales, comme les petits commerces ou les établissements scolaires, sans jamais sacrifier la qualité ni la modernité.</p>
+    </div>
+
+    <div class="identity-card reveal stagger-2">
+      <div class="identity-icon">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3a2.85 2.83 0 114 4L7.5 20.5 2 22l1.5-5.5z"/></svg>
+      </div>
+      <div class="identity-label">Slogan</div>
+      <p class="identity-slogan" id="sloganText" data-text="Coder avec rigueur. Designer avec intention."></p>
+    </div>
+
+    <div class="identity-card reveal stagger-3">
+      <div class="identity-icon">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.4 7.2H22l-6 4.6 2.3 7.2-6.3-4.6-6.3 4.6 2.3-7.2-6-4.6h7.6z"/></svg>
+      </div>
+      <div class="identity-label">Valeurs</div>
+      <ul class="identity-values">
+        <li><span>Rigueur</span></li>
+        <li><span>Curiosité</span></li>
+        <li><span>Autonomie</span></li>
+        <li><span>Sens du détail</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-top-row">
+    <div class="footer-col footer-brand-block">
+      <a href="index.html" class="nav-brand">
+        <svg width="30" height="30" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="40" height="40" rx="11" fill="url(#logoGradFooter)"/>
+          <path d="M13 27L18.2 13H21.8L27 27H23.6L22.5 23.8H17.4L16.3 27H13ZM18.3 21.1H21.6L20.3 17.1H19.7L18.3 21.1Z" fill="white"/>
+          <defs>
+            <linearGradient id="logoGradFooter" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#8677F2"/>
+              <stop offset="1" stop-color="#5A47D6"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <span class="nav-logo">Ariel<span>.</span>Sanfo</span>
+      </a>
+      <p class="footer-blurb">Développeur full-stack basé à Yaoundé — je conçois des applications mobiles et web, de la maquette au déploiement.</p>
+      <span class="footer-badge"><span class="dot"></span> Disponible pour missions</span>
+    </div>
+    <div class="footer-col">
+      <div class="footer-col-title">Navigation</div>
+      <a href="about.html">À propos</a>
+      <a href="index.html#work">Projets</a>
+      <a href="skills.html">Compétences</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="footer-col">
+      <div class="footer-col-title">Contact</div>
+      <a href="mailto:arielsanfo@gmail.com">arielsanfo@gmail.com</a>
+      <a href="tel:+237673783111">+237 673 78 31 11</a>
+      <a href="contact.html">Nkoabang, Yaoundé</a>
+    </div>
+    <div class="footer-col">
+      <div class="footer-col-title">Suivre</div>
+      <div class="footer-social-row">
+        <a href="https://github.com/arielsanfo" class="footer-social-icon" aria-label="GitHub">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58 0-.29-.01-1.04-.02-2.04-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.21.08 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.8 5.63-5.48 5.92.43.37.81 1.1.81 2.22 0 1.6-.01 2.89-.01 3.29 0 .32.21.7.83.58C20.56 21.79 24 17.29 24 12c0-6.63-5.37-12-12-12z"/></svg>
+        </a>
+        <a href="mailto:arielsanfo@gmail.com" class="footer-social-icon" aria-label="Email">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 6l10 7L22 6"/></svg>
+        </a>
+        <a href="tel:+237673783111" class="footer-social-icon" aria-label="Téléphone">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Ariel Sanfo. Tous droits réservés.</span>
+    <span class="footer-made-with">Fait avec ♥ à Yaoundé</span>
+    <a href="index.html#top" class="footer-top">Haut de page ↑</a>
+  </div>
+</footer>
+
+
+<script src="common.js"></script>
+<script src="about.js"></script>
+</body>
+</html>

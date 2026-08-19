@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Ariel Sanfo</title>
+<link rel="stylesheet" href="style.css">
+<style>@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap');</style>
+</head>
+<body>
+
+<nav class="nav" id="nav">
+  <a href="index.html" class="nav-brand">
+    <svg width="34" height="34" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <rect width="40" height="40" rx="11" fill="url(#logoGrad)"/>
+      <path d="M13 27L18.2 13H21.8L27 27H23.6L22.5 23.8H17.4L16.3 27H13ZM18.3 21.1H21.6L20.3 17.1H19.7L18.3 21.1Z" fill="white"/>
+      <defs>
+        <linearGradient id="logoGrad" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#8677F2"/>
+          <stop offset="1" stop-color="#5A47D6"/>
+        </linearGradient>
+      </defs>
+    </svg>
+    <span class="nav-logo">Ariel<span>.</span>Sanfo</span>
+  </a>
+  <div class="nav-links" id="navLinks">
+    <a href="about.html">À propos</a>
+    <a href="index.html#work">Projets</a>
+    <a href="skills.html">Compétences</a>
+    <a href="contact.html" class="active">Contact</a>
+  </div>
+  <a href="contact.html" class="nav-cta">Me contacter</a>
+  <button class="nav-burger" id="navBurger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="about.html">À propos</a>
+  <a href="index.html#work">Projets</a>
+  <a href="skills.html">Compétences</a>
+  <a href="contact.html">Contact</a>
+</div>
+
+<section class="section contact-section" id="contact">
+  <div class="contact-hero reveal">
+    <div class="contact-photo-wrap">
+      <div class="contact-photo-glow"></div>
+      <img src="photo-ariel.jpg" alt="Ariel Sanfo, développeur full-stack" class="contact-photo">
+      <div class="contact-photo-badge"><span class="dot"></span> Disponible</div>
+    </div>
+    <div class="contact-hero-info">
+      <div class="section-tag">Contact</div>
+      <h2 class="contact-title">Un projet en tête ?<br>Discutons-en.</h2>
+      <p class="contact-lead">Ariel Sanfo — développeur full-stack basé à Yaoundé, disponible pour des missions freelance en télétravail : développement mobile Flutter ou applications web full-stack.</p>
+      <div class="contact-actions" style="justify-content:flex-start;">
+        <a href="mailto:arielsanfo@gmail.com" class="btn-primary contact-btn">
+          Écrire un email
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3 11L11 3M11 3H4M11 3V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="https://github.com/arielsanfo" class="btn-outline contact-btn">Voir GitHub</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="contact-grid">
+    <a href="mailto:arielsanfo@gmail.com" class="contact-card reveal stagger-1">
+      <div class="contact-card-icon">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 6l10 7L22 6"/></svg>
+      </div>
+      <div class="contact-card-text">
+        <span class="contact-card-label">Email</span>
+        <span class="contact-card-value">arielsanfo@gmail.com</span>
+      </div>
+    </a>
+
+    <a href="tel:+237673783111" class="contact-card reveal stagger-1">
+      <div class="contact-card-icon">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+      </div>
+      <div class="contact-card-text">
+        <span class="contact-card-label">Téléphone</span>
+        <span class="contact-card-value">+237 673 78 31 11</span>
+      </div>
+    </a>
+
+    <a href="tel:+237692019874" class="contact-card reveal stagger-2">
+      <div class="contact-card-icon">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+      </div>
+      <div class="contact-card-text">
+        <span class="contact-card-label">Téléphone (2)</span>
+        <span class="contact-card-value">+237 692 01 98 74</span>
+      </div>
+    </a>
+
+    <div class="contact-card reveal stagger-2">
+      <div class="contact-card-icon">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      </div>
+      <div class="contact-card-text">
+        <span class="contact-card-label">Localisation</span>
+        <span class="contact-card-value">Nkoabang, Yaoundé, Cameroun</span>
+      </div>
+    </div>
+
+    <a href="https://github.com/arielsanfo" class="contact-card reveal stagger-3">
+      <div class="contact-card-icon">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58 0-.29-.01-1.04-.02-2.04-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.21.08 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 016.01 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.8 5.63-5.48 5.92.43.37.81 1.1.81 2.22 0 1.6-.01 2.89-.01 3.29 0 .32.21.7.83.58C20.56 21.79 24 17.29 24 12c0-6.63-5.37-12-12-12z"/></svg>
+      </div>
+      <div class="contact-card-text">
+        <span class="contact-card-label">GitHub</span>
+        <span class="contact-card-value">github.com/arielsanfo</span>
+      </div>
+    </a>
+
+    <div class="contact-card reveal stagger-3">
+      <div class="contact-card-icon contact-card-icon-avail">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+      </div>
+      <div class="contact-card-text">
+        <span class="contact-card-label">Statut</span>
+        <span class="contact-card-value avail">Disponible pour missions</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-top-row">
+    <div class="footer-col footer-brand-block">
+      <a href="index.html" class="nav-brand">
+        <svg width="30" height="30" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="40" height="40" rx="11" fill="url(#logoGradFooter)"/>
+          <path d="M13 27L18.2 13H21.8L27 27H23.6L22.5 23.8H17.4L16.3 27H13ZM18.3 21.1H21.6L20.3 17.1H19.7L18.3 21.1Z" fill="white"/>
+          <defs>
+            <linearGradient id="logoGradFooter" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#8677F2"/>
+              <stop offset="1" stop-color="#5A47D6"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <span class="nav-logo">Ariel<span>.</span>Sanfo</span>
+      </a>
+      <p class="footer-blurb">Développeur full-stack basé à Yaoundé — je conçois des applications mobiles et web, de la maquette au déploiement.</p>
+      <span class="footer-badge"><span class="dot"></span> Disponible pour missions</span>
+    </div>
+    <div class="footer-col">
+      <div class="footer-col-title">Navigation</div>
+      <a href="about.html">À propos</a>
+      <a href="index.html#work">Projets</a>
+      <a href="skills.html">Compétences</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="footer-col">
+      <div class="footer-col-title">Contact</div>
+      <a href="mailto:arielsanfo@gmail.com">arielsanfo@gmail.com</a>
+      <a href="tel:+237673783111">+237 673 78 31 11</a>
+      <a href="contact.html">Nkoabang, Yaoundé</a>
+    </div>
+    <div class="footer-col">
+      <div class="footer-col-title">Suivre</div>
+      <div class="footer-social-row">
+        <a href="https://github.com/arielsanfo" class="footer-social-icon" aria-label="GitHub">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58 0-.29-.01-1.04-.02-2.04-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.21.08 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.8 5.63-5.48 5.92.43.37.81 1.1.81 2.22 0 1.6-.01 2.89-.01 3.29 0 .32.21.7.83.58C20.56 21.79 24 17.29 24 12c0-6.63-5.37-12-12-12z"/></svg>
+        </a>
+        <a href="mailto:arielsanfo@gmail.com" class="footer-social-icon" aria-label="Email">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 6l10 7L22 6"/></svg>
+        </a>
+        <a href="tel:+237673783111" class="footer-social-icon" aria-label="Téléphone">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Ariel Sanfo. Tous droits réservés.</span>
+    <span class="footer-made-with">Fait avec ♥ à Yaoundé</span>
+    <a href="index.html#top" class="footer-top">Haut de page ↑</a>
+  </div>
+</footer>
+
+
+<script src="common.js"></script>
+</body>
+</html>
